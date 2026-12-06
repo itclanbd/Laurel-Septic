@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Quote & Price Estimator | Laurel Fork Septic & Pumping</title>
+  <meta name="description" content="Get a price range for septic pumping, inspections, risers and line jetting in two minutes, then send a quote request. Same-day reply during office hours.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- chrome:top -->
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <p><span class="pulse" aria-hidden="true"></span> Sewage backing up? We answer 24/7: <a href="tel:+18285550142">(828) 555-0142</a></p>
+    <p class="topbar__hours">Office: Mon–Fri 7am–6pm, Sat 8am–noon · <a href="quote.html" aria-current="page">Get a price</a></p>
+  </div>
+</div>
+
+<header class="site-head" id="top">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html" aria-label="Laurel Fork Septic &amp; Pumping, home">
+      <img src="assets/img/logo.svg" alt="" width="44" height="44">
+      <span class="brand__text">
+        <strong>Laurel Fork</strong>
+        <small>Septic &amp; Pumping · Since 1998</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span><span class="sr">Menu</span>
+    </button>
+
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="service-areas.html">Service Areas</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="emergency.html" class="nav__emergency">Emergency</a>
+      <a class="nav__login" href="dashboard/login.html" title="Owner login"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg><span class="nav__login-txt">Owner login</span></a>
+      <a class="btn btn--small" href="booking.html">Book Online</a>
+    </nav>
+  </div>
+</header>
+<!-- /chrome:top -->
+
+<main id="main">
+
+<section class="phead phead--short" style="background-image:url('assets/img/photos/tank-concrete.jpg');background-position:center 40%">
+  <div class="wrap phead__in">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Request a Quote</li></ol>
+      <h1>Get a price <span class="hl">before we come</span></h1>
+      <p class="lede">Answer four questions for a price range right away, then send the request. During office hours we confirm the exact price within the hour, by text unless you'd rather we call.</p>
+    </div>
+  </div>
+  <svg class="edge edge--hero" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path class="edge__seam" d="M0 30 C120 18 220 40 360 28 S600 12 760 26 1020 40 1160 24 1360 18 1440 26 V70 H0Z"/><path class="edge__soil" d="M0 44 C140 34 260 54 420 42 S660 30 820 44 1080 56 1240 40 1400 38 1440 44 V70 H0Z"/></svg>
+</section>
+
+<section class="quote" id="quote" style="padding-top:56px">
+  <div class="wrap quote__in quote__in--est">
+    <div>
+      <form class="est" id="est" aria-labelledby="estTitle">
+        <h2 id="estTitle">Price estimator</h2>
+        <p>Same price list the office uses. You'll see the total before you send anything.</p>
+        <div class="est__grid">
+          <fieldset>
+            <legend>What do you need?</legend>
+            <div class="seg">
+              <label><input type="radio" name="svc" value="pump" checked><span>Pump-out</span></label>
+              <label><input type="radio" name="svc" value="inspect"><span>Home-sale inspection</span></label>
+              <label><input type="radio" name="svc" value="risers"><span>Risers</span></label>
+              <label><input type="radio" name="svc" value="camera"><span>Line camera &amp; jetting</span></label>
+            </div>
+          </fieldset>
+          <fieldset data-for="pump inspect">
+            <legend>Tank size</legend>
+            <div class="seg">
+              <label><input type="radio" name="size" value="1000" checked><span>Up to 1,000 gal</span></label>
+              <label><input type="radio" name="size" value="1250"><span>1,250</span></label>
+              <label><input type="radio" name="size" value="1500"><span>1,500</span></label>
+              <label><input type="radio" name="size" value="2000"><span>2,000 / two tanks</span></label>
+              <label><input type="radio" name="size" value="unknown"><span>Not sure</span></label>
+            </div>
+          </fieldset>
+          <fieldset data-for="pump inspect">
+            <legend>The lids are…</legend>
+            <div class="seg">
+              <label><input type="radio" name="lids" value="risers" checked><span>At ground level (risers)</span></label>
+              <label><input type="radio" name="lids" value="buried"><span>Buried, we know where</span></label>
+              <label><input type="radio" name="lids" value="unknown"><span>No idea where they are</span></label>
+            </div>
+          </fieldset>
+          <fieldset data-for="risers">
+            <legend>How many lids?</legend>
+            <div class="seg">
+              <label><input type="radio" name="count" value="1"><span>1</span></label>
+              <label><input type="radio" name="count" value="2" checked><span>2</span></label>
+              <label><input type="radio" name="count" value="3"><span>3</span></label>
+            </div>
+            <label style="flex-direction:row;align-items:center;gap:8px;margin-top:10px"><input type="checkbox" name="withPump" checked> Do it with a pump-out (saves a trip)</label>
+          </fieldset>
+          <fieldset data-for="pump inspect camera">
+            <legend>Where can the truck park?</legend>
+            <div class="seg">
+              <label><input type="radio" name="hose" value="near" checked><span>Within 150 ft of the tank</span></label>
+              <label><input type="radio" name="hose" value="far"><span>150 to 300 ft away</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>When?</legend>
+            <div class="seg">
+              <label><input type="radio" name="when" value="weekday" checked><span>A route day</span></label>
+              <label><input type="radio" name="when" value="after"><span>Tonight / weekend (emergency)</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <output class="est__out" id="estOut" aria-live="polite">
+          <span class="est__range">$395</span>
+          <b>Septic pump-out</b>
+          <small>Estimate for a normal residential tank.</small>
+        </output>
+        <button class="btn btn--light est__use" type="button" id="estUse">Use this in my request ↓</button>
+        <p style="font-size:.8rem;margin:12px 0 0;color:rgba(245,239,227,.65)">Drainfield work, new systems and grease routes are priced after a site visit.</p>
+      </form>
+
+      <div class="slots">
+        <h3>Next available pump-out times</h3>
+        <div class="slots__list" id="slots" role="list"></div>
+        <noscript><p>Call (828) 555-0142 for the next open times.</p></noscript>
+        <p class="slots__hint">Pick one if it works for you. We'll confirm by text. <span class="demo-tag">Sample times for this demo</span> Or <a href="booking.html">pick any day on the calendar</a>.</p>
+      </div>
+    </div>
+
+    <div>
+      <form class="qform" id="quoteForm" novalidate>
+        <h2 style="font-size:2rem;color:var(--pine)">Request a quote</h2>
+        <p style="color:var(--muted);font-size:.95rem">Office hours replies within the hour. After hours, first thing in the morning.</p>
+        <div class="qform__grid">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label class="wide">Service address<input name="address" required autocomplete="street-address" placeholder="Street address and town"></label>
+          <label>Service needed
+            <select name="need" id="need">
+              <option>Routine pump-out</option>
+              <option>Inspection for a home sale</option>
+              <option>Slow drains / odor</option>
+              <option value="emergency">Sewage backing up (emergency)</option>
+              <option>Drainfield problem</option>
+              <option>Riser or lid install</option>
+              <option>Grease trap (business)</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Last pumped
+            <select name="lastPumped">
+              <option>Not sure</option><option>Within 2 years</option><option>2–4 years ago</option>
+              <option>5+ years ago</option><option>Never, as far as I know</option>
+            </select>
+          </label>
+          <label class="wide">Notes<textarea name="notes" rows="4" placeholder="Gate code, steep driveway, dogs, tank under a deck, closing date, etc."></textarea></label>
+          <input type="hidden" name="slot" id="slotField">
+          <input type="hidden" name="estimate" id="estField">
+          <fieldset class="wide pref">
+            <legend>Preferred contact</legend>
+            <label><input type="radio" name="pref" value="text" checked> Text</label>
+            <label><input type="radio" name="pref" value="call"> Call</label>
+            <label><input type="radio" name="pref" value="email"> Email</label>
+          </fieldset>
+          <label class="wide">How did you hear about us?
+            <select name="source">
+              <option>Google</option><option>Friend or neighbor</option><option>Facebook / Nextdoor</option>
+              <option>Saw our truck</option><option>Realtor</option><option>Past customer</option>
+            </select>
+          </label>
+        </div>
+        <p class="qform__emerg" id="emergNote" hidden>If sewage is backing up right now, please call <a href="tel:+18285550142">(828) 555-0142</a> instead of using the form, and stop using water until we get there.</p>
+        <p class="qform__slot" id="slotNote" hidden></p>
+        <button class="btn btn--wide" type="submit">Send request</button>
+        <p class="qform__fine">We only use your contact information for this request and your service reminders.</p>
+        <div class="qform__done" id="quoteDone" hidden></div>
+      </form>
+
+      <address class="contact-card" style="margin-top:26px">
+        <b>Rather talk to someone?</b>
+        <a href="tel:+18285550142">(828) 555-0142</a> · Mon–Fri 7am–6pm, Sat 8am–noon · <a href="contact.html">Other ways to reach us</a>
+      </address>
+    </div>
+  </div>
+</section>
+
+<section class="sec-dark sec-tight">
+  <div class="wrap">
+    <header class="section-head section-head--left" style="margin-bottom:28px">
+      <h2>What happens <span class="hl">after you send it</span></h2>
+    </header>
+    <ol class="steps" style="border-top-color:rgba(255,255,255,.4)">
+      <li style="color:rgba(245,239,227,.75)"><b style="color:#fff">We check your history</b>If we've pumped the tank before, even for a previous owner, we already know its size and where the lids are.</li>
+      <li style="color:rgba(245,239,227,.75)"><b style="color:#fff">You get a firm price</b>By text, call or email, whichever you picked. No "we'll see when we get there."</li>
+      <li style="color:rgba(245,239,227,.75)"><b style="color:#fff">Pick a time</b>Reply with a slot number, or use the time you already chose here.</li>
+      <li style="color:rgba(245,239,227,.75)"><b style="color:#fff">Nothing extra without asking</b>If the driver finds something else, you get photos and a price before any extra work.</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<!-- chrome:bottom -->
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <img src="assets/img/logo.svg" alt="" width="40" height="40">
+      <p><b>Laurel Fork Septic &amp; Pumping</b><br>Septic pumping and repair in Western North Carolina since 1998.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="services.html#pumping">Septic pumping</a>
+      <a href="services.html#inspections">Real estate inspections</a>
+      <a href="services.html#drainfields">Drainfields</a>
+      <a href="services.html#risers">Risers &amp; lids</a>
+      <a href="services.html#grease">Grease traps</a>
+      <a href="emergency.html">24/7 emergency</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="service-areas.html">Service areas</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div>
+      <h4>Book</h4>
+      <a href="booking.html">Book online</a>
+      <a href="quote.html">Request a quote</a>
+      <a href="tel:+18285550142">(828) 555-0142</a>
+      <a href="mailto:office@laurelforkseptic.com">office@laurelforkseptic.com</a>
+      <p class="foot__small">1180 Old Cane Creek Rd<br>Fairview, NC 28730</p>
+    </div>
+  </div>
+  <div class="wrap foot__base">
+    <p>© <span id="yr">2026</span> Laurel Fork Septic &amp; Pumping, LLC · NC On-Site Wastewater cert. #4127-I · Licensed &amp; insured</p>
+    <a href="dashboard/login.html">Owner login</a>
+  </div>
+  <details class="wrap credits">
+    <summary>Photo and video credits</summary>
+    <p>
+      Pump truck photos: <a href="https://www.flickr.com/photos/80223459@N05/52164686492">1</a>, <a href="https://www.flickr.com/photos/80223459@N05/48266809926">2</a>, <a href="https://www.flickr.com/photos/80223459@N05/48266814481">3</a> by Yellowstone National Park (public domain).
+      Installation photos: <a href="https://www.flickr.com/photos/40333667@N06/6173838412">risers</a> and <a href="https://www.flickr.com/photos/40333667@N06/6173314971">drainfield</a> by GlissMedia.
+      <a href="https://www.flickr.com/photos/60436643@N00/3448771431">Grease trap</a> by peretzpup.
+      <a href="https://www.flickr.com/photos/146832554@N06/44914081791">Asheville</a> by pom'.
+      These are licensed <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.
+      <a href="https://commons.wikimedia.org/w/index.php?curid=170104778">Tank in red clay</a> by Jonathan Billinger (CC BY-SA 2.0);
+      <a href="https://commons.wikimedia.org/w/index.php?curid=90724340">tank with risers</a> and <a href="https://commons.wikimedia.org/wiki/File:Japanese_septic_tank.jpg">fiberglass tank</a> by Project Kei, and
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_tank_1.jpg">concrete tank</a> by Nonztp, cropped (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>);
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_Tank_(3190648345).jpg">tank in gravel</a> by SuSanA Secretariat and
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_Systems_and_Steep_Slopes_(33)_(5097752780).jpg">tank outlet</a>,
+      <a href="https://commons.wikimedia.org/wiki/File:Off-Site_Septic_Systems_(24)_(5097134293).jpg">pipes in red clay</a>,
+      <a href="https://commons.wikimedia.org/wiki/File:Off-Site_Septic_Systems_(36)_(5097137815).jpg">drainfield in the woods</a> and
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_Systems_and_Steep_Slopes_(17)_(5097149273).jpg">line on a slope</a> by Soil Science from Raleigh, some cropped (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>);
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_tank_image_01.jpg">tank lids</a> by Wikideas1 (CC0).
+      Hero video: made from the pump truck, fiberglass tank and gravel-bed tank photos credited above (CC BY-SA 4.0).
+      Videos are embedded from YouTube and belong to their channels: Southwest Environmental Finance Center, NH Department of Environmental Services, Mississippi State University Extension, OkstateWater.
+    </p>
+  </details>
+</footer>
+
+<div class="mbar">
+  <a href="tel:+18285550142">Call</a>
+  <a href="quote.html">Get a quote</a>
+</div>
+
+<div class="chat" id="chat">
+  <button class="chat__launch" id="chatLaunch" aria-expanded="false" aria-controls="chatPanel">
+    <span class="chat__avatar">D</span>
+    <span class="chat__label">Questions? <b>Chat with us</b></span>
+  </button>
+  <section class="chat__panel" id="chatPanel" aria-label="Chat with Darlene" hidden>
+    <header class="chat__head">
+      <span class="chat__avatar">D</span>
+      <div><b>Darlene</b><small>Laurel Fork Septic · office chat</small></div>
+      <button class="chat__close" id="chatClose" aria-label="Close chat">×</button>
+    </header>
+    <div class="chat__log" id="chatLog" aria-live="polite"></div>
+    <div class="chat__chips" id="chatChips"></div>
+    <form class="chat__form" id="chatForm">
+      <input id="chatInput" placeholder="Type your question…" autocomplete="off" aria-label="Your message">
+      <button aria-label="Send">➤</button>
+    </form>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<!-- /chrome:bottom -->
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/leads.js"></script>
+<script src="assets/js/tools.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/chatbot.js"></script>
+</body>
+</html>

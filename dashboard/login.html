@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Laurel Fork Office</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&amp;family=Libre+Franklin:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    /* Login screen for the owner dashboard. Same tokens as assets/dashboard.css. */
+    :root {
+      --pine: #1E3A2F; --pine-2: #2C5242; --clay: #B8582E; --clay-dk: #94431F; --mustard: #E2A93B;
+      --cream: #F5EFE3; --paper: #FBF8F2; --ink: #1C211E; --muted: #5B635D; --line: #E2D9C8; --sage: #A9BCA9;
+      --warm-bg: #FBEFD2; --warm: #75550F; --ok-bg: #E3EFE6; --ok: #22573D;
+      --f-head: "Big Shoulders Display", "Arial Narrow", sans-serif;
+      --f-body: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; font: 400 15px/1.5 var(--f-body); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+    a { color: var(--clay-dk); text-underline-offset: 3px; }
+    button, input { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+    svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+    .login { display: grid; grid-template-columns: minmax(420px, 1fr) 1.15fr; min-height: 100vh; }
+    .pane { display: flex; flex-direction: column; padding: 28px 40px; }
+    .pane__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 11px; color: var(--pine); text-decoration: none; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; }
+    .brand span { display: flex; flex-direction: column; line-height: 1; }
+    .brand b { font: 800 23px/1 var(--f-head); text-transform: uppercase; letter-spacing: .02em; }
+    .brand small { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+    .back { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--ink); }
+
+    .form-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; max-width: 400px; margin: 0 auto; padding: 40px 0; }
+    h1 { margin: 0; font: 800 44px/1 var(--f-head); text-transform: uppercase; letter-spacing: .01em; color: var(--pine); }
+    .lede { margin: 8px 0 22px; color: var(--muted); }
+
+
+    .field { margin-bottom: 15px; }
+    .field label, .field__row { display: flex; justify-content: space-between; align-items: baseline; font-weight: 600; font-size: 13.5px; margin-bottom: 6px; }
+    .field__row a { font-weight: 500; font-size: 13px; }
+    .input { position: relative; }
+    .input svg { position: absolute; left: 13px; top: 13px; color: var(--muted); }
+    .input input { width: 100%; height: 46px; padding: 0 14px 0 40px; border: 1px solid var(--line); border-radius: 10px; background: #fff; font-size: 15px; }
+    .input input:focus { outline: none; border-color: var(--pine-2); box-shadow: 0 0 0 3px rgba(44,82,66,.14); }
+    .input input[aria-invalid="true"] { border-color: #9B2F17; }
+    .reveal { position: absolute; right: 6px; top: 6px; height: 34px; padding: 0 10px; border: 0; border-radius: 7px; background: none; color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; }
+    .reveal:hover { background: #F4F2EE; color: var(--ink); }
+    .err { margin: 6px 0 0; font-size: 13px; color: #9B2F17; }
+
+    .check { display: flex; align-items: center; gap: 9px; margin: 4px 0 20px; font-size: 14px; cursor: pointer; }
+    .check input { width: 17px; height: 17px; accent-color: var(--pine); margin: 0; }
+
+    .btn { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; height: 48px; border: 0; border-radius: 10px; background: var(--clay); color: #fff; font-weight: 600; font-size: 15.5px; cursor: pointer; }
+    .btn:hover { background: var(--clay-dk); }
+    .btn[disabled] { opacity: .8; cursor: progress; }
+    .spin { width: 16px; height: 16px; border: 2px solid rgba(255,255,255,.4); border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .note { margin-top: 14px; padding: 10px 13px; border-radius: 10px; background: var(--ok-bg); color: var(--ok); font-size: 13.5px; }
+    .help { margin-top: 26px; font-size: 13.5px; color: var(--muted); text-align: center; }
+    .pane__foot { font-size: 12.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    .art { position: relative; overflow: hidden; background: var(--pine) url("../assets/img/photos/truck-hoses.jpg") center / cover no-repeat; color: var(--cream); display: flex; flex-direction: column; justify-content: flex-end; padding: 44px; }
+    .art::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,58,47,.15) 0%, rgba(30,58,47,.55) 45%, rgba(20,40,32,.94) 100%); }
+    .art > * { position: relative; }
+    .art__kicker { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: rgba(245,239,227,.14); border: 1px solid rgba(245,239,227,.25); margin-bottom: 14px; }
+    .art h2 { margin: 0 0 18px; font: 800 52px/.95 var(--f-head); text-transform: uppercase; max-width: 560px; }
+    .art h2 em { font-style: normal; color: #F1A57F; }
+    .art ul { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 9px; max-width: 520px; }
+    .art li { display: flex; gap: 10px; align-items: center; font-size: 15px; color: rgba(245,239,227,.92); }
+    .art li svg { color: var(--mustard); }
+    .art__credit { font-size: 11.5px; color: rgba(245,239,227,.6); }
+    .art__credit a { color: inherit; }
+
+    @media (max-width: 900px) {
+      .login { grid-template-columns: 1fr; }
+      .art { display: none; }
+      .pane { padding: 22px 22px; }
+      h1 { font-size: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="login">
+    <section class="pane">
+      <div class="pane__top">
+        <a class="brand" href="../index.html" aria-label="Laurel Fork Septic &amp; Pumping website">
+          <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+          <span><b>Laurel Fork</b><small>Office</small></span>
+        </a>
+        <a class="back" href="../index.html"><svg viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></svg>Back to website</a>
+      </div>
+
+      <div class="form-wrap">
+        <h1>Sign in</h1>
+        <p class="lede">The office dashboard: inquiries, quotes, today's route and invoices.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <div class="input">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4 7 8 6 8-6"/></svg>
+              <input id="email" name="email" type="email" autocomplete="username" value="karen@laurelforkseptic.com" required aria-describedby="emailErr">
+            </div>
+            <p class="err" id="emailErr" hidden>Enter your email address.</p>
+          </div>
+          <div class="field">
+            <div class="field__row"><label for="password" style="margin:0">Password</label><a href="#" id="forgot">Forgot password?</a></div>
+            <div class="input">
+              <svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
+              <input id="password" name="password" type="password" autocomplete="current-password" value="LaurelFork#1998" required aria-describedby="pwErr">
+              <button class="reveal" id="reveal" type="button" aria-controls="password" aria-pressed="false">Show</button>
+            </div>
+            <p class="err" id="pwErr" hidden>Enter your password.</p>
+          </div>
+          <label class="check"><input type="checkbox" id="remember" checked> Keep me signed in on this computer</label>
+          <button class="btn" id="go" type="submit"><span id="goTxt">Sign in</span><svg viewBox="0 0 24 24" id="goIco"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="note" id="forgotNote" role="status" hidden>Ask Karen in the office to reset your password, or call <a href="tel:+18285550142">(828) 555-0142</a>.</p>
+        </form>
+
+        <p class="help">Locked out? Call the office: <a href="tel:+18285550142">(828) 555-0142</a></p>
+      </div>
+
+      <div class="pane__foot">
+        <span>© 2026 Laurel Fork Septic &amp; Pumping, LLC</span>
+      </div>
+    </section>
+
+    <aside class="art" aria-hidden="true">
+      <span class="art__kicker">Owner &amp; office</span>
+      <h2>Every call, quote and <em>pump-out</em> in one place.</h2>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>New website inquiries waiting at the top</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Today's jobs and emergency calls on one route</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Invoices and pumping reminders that send themselves</li>
+      </ul>
+      <p class="art__credit">Photo: Yellowstone National Park, public domain</p>
+    </aside>
+  </div>
+
+  <script>
+  (function () {
+    var form = document.getElementById('loginForm');
+    var email = document.getElementById('email'), pw = document.getElementById('password');
+    var reveal = document.getElementById('reveal');
+
+    reveal.addEventListener('click', function () {
+      var show = pw.type === 'password';
+      pw.type = show ? 'text' : 'password';
+      reveal.textContent = show ? 'Hide' : 'Show';
+      reveal.setAttribute('aria-pressed', String(show));
+    });
+
+    document.getElementById('forgot').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.getElementById('forgotNote').hidden = false;
+    });
+
+    function check(input, errId) {
+      var bad = !input.value.trim();
+      input.setAttribute('aria-invalid', String(bad));
+      document.getElementById(errId).hidden = !bad;
+      return !bad;
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ok = check(email, 'emailErr') & check(pw, 'pwErr');
+      if (!ok) { (email.value.trim() ? pw : email).focus(); return; }
+      var btn = document.getElementById('go');
+      btn.disabled = true;
+      document.getElementById('goTxt').textContent = 'Signing in…';
+      document.getElementById('goIco').outerHTML = '<span class="spin" aria-hidden="true"></span>';
+      // No server check yet: open the dashboard (at ?next=#/route if one was given).
+      var next = new URLSearchParams(location.search).get('next') || '';
+      setTimeout(function () { location.href = 'index.html' + (/^#\//.test(next) ? next : ''); }, 450);
+    });
+  })();
+  </script>
+</body>
+</html>

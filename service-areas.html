@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Areas: Buncombe, Henderson, Haywood & Madison | Laurel Fork Septic</title>
+  <meta name="description" content="Septic pumping route days and towns we serve in Buncombe, Henderson, Haywood and Madison counties, NC. Check your town or ZIP code.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- chrome:top -->
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <p><span class="pulse" aria-hidden="true"></span> Sewage backing up? We answer 24/7: <a href="tel:+18285550142">(828) 555-0142</a></p>
+    <p class="topbar__hours">Office: Mon–Fri 7am–6pm, Sat 8am–noon · <a href="quote.html">Get a price</a></p>
+  </div>
+</div>
+
+<header class="site-head" id="top">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html" aria-label="Laurel Fork Septic &amp; Pumping, home">
+      <img src="assets/img/logo.svg" alt="" width="44" height="44">
+      <span class="brand__text">
+        <strong>Laurel Fork</strong>
+        <small>Septic &amp; Pumping · Since 1998</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span><span class="sr">Menu</span>
+    </button>
+
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="service-areas.html" aria-current="page">Service Areas</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="emergency.html" class="nav__emergency">Emergency</a>
+      <a class="nav__login" href="dashboard/login.html" title="Owner login"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg><span class="nav__login-txt">Owner login</span></a>
+      <a class="btn btn--small" href="booking.html">Book Online</a>
+    </nav>
+  </div>
+</header>
+<!-- /chrome:top -->
+
+<main id="main">
+
+<section class="phead" style="background-image:url('assets/img/photos/asheville-i26.jpg');background-position:center 60%">
+  <div class="wrap phead__in">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Service Areas</li></ol>
+      <h1>Four counties, <span class="hl">set route days</span></h1>
+      <p class="lede">Each truck works one side of the mountains on set days. That's how we keep travel charges off your bill. Emergencies go out any day, anywhere we cover.</p>
+      <div class="hero__ctas">
+        <a class="btn" href="booking.html">See open days for my town</a>
+        <a class="btn btn--ghost btn--light" href="tel:+18285550142">(828) 555-0142</a>
+      </div>
+    </div>
+    <div class="phead__pin" aria-hidden="true">
+      <figure class="pin"><img src="assets/img/photos/hero-pumping.jpg" width="1024" height="683" alt=""><figcaption>Long hose run, gravel lot</figcaption></figure>
+    </div>
+  </div>
+  <svg class="edge edge--hero" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path class="edge__seam" d="M0 30 C120 18 220 40 360 28 S600 12 760 26 1020 40 1160 24 1360 18 1440 26 V70 H0Z"/><path class="edge__soil" d="M0 44 C140 34 260 54 420 42 S660 30 820 44 1080 56 1240 40 1400 38 1440 44 V70 H0Z"/></svg>
+</section>
+
+<section class="sec-light">
+  <div class="wrap">
+    <header class="section-head section-head--split">
+      <div>
+        <h2>Where the trucks <span class="hl">go</span></h2>
+        <p class="note" style="margin:0">Tap a county, or type your town or ZIP.</p>
+      </div>
+      <form class="area-check" id="areaCheck" style="min-width:min(420px,100%)">
+        <label for="town">Check your town or ZIP code</label>
+        <div class="area-check__row">
+          <input id="town" name="town" placeholder="e.g. Mars Hill or 28732" autocomplete="address-level2">
+          <button class="btn btn--small" type="submit">Check</button>
+        </div>
+        <p class="area-check__out" id="areaOut" aria-live="polite"></p>
+      </form>
+    </header>
+
+    <div class="cmap" id="cmap">
+      <figure class="cmap__fig">
+        <svg viewBox="0 0 560 520" role="group" aria-label="Map of the four counties we serve">
+          <g class="cty" data-county="Madison" tabindex="0" role="button" aria-label="Madison County">
+            <path fill="#5E7A63" d="M170 92 L205 30 L300 16 L420 12 L468 58 L452 118 L438 152 L330 176 L232 160 Z"/>
+            <text x="318" y="92" text-anchor="middle">Madison</text><text class="cty__days" x="318" y="112" text-anchor="middle">Thu</text>
+          </g>
+          <g class="cty" data-county="Haywood" tabindex="0" role="button" aria-label="Haywood County">
+            <path fill="#A87A1F" d="M30 196 L118 132 L170 92 L232 160 L214 250 L268 320 L222 402 L126 424 L42 334 Z"/>
+            <text x="132" y="292" text-anchor="middle">Haywood</text><text class="cty__days" x="132" y="312" text-anchor="middle">Tue · Fri</text>
+          </g>
+          <g class="cty" data-county="Buncombe" tabindex="0" role="button" aria-label="Buncombe County">
+            <path fill="#2C5242" d="M232 160 L330 176 L438 152 L500 192 L522 282 L472 332 L362 342 L268 320 L214 250 Z"/>
+            <text x="372" y="236" text-anchor="middle">Buncombe</text><text class="cty__days" x="372" y="256" text-anchor="middle">Mon · Wed · Fri</text>
+          </g>
+          <g class="cty" data-county="Henderson" tabindex="0" role="button" aria-label="Henderson County">
+            <path fill="#B8582E" d="M268 320 L362 342 L472 332 L522 384 L484 470 L342 504 L250 462 L222 402 Z"/>
+            <text x="374" y="420" text-anchor="middle">Henderson</text><text class="cty__days" x="374" y="440" text-anchor="middle">Tue · Thu</text>
+          </g>
+          <g aria-hidden="true">
+            <g class="townpin"><circle cx="352" cy="282" r="5"/><text x="306" y="300">Asheville</text></g>
+            <g class="townpin townpin--hq"><circle cx="446" cy="300" r="7"/><text x="440" y="322">Fairview (us)</text></g>
+            <g class="townpin"><circle cx="348" cy="194" r="4"/><text x="282" y="200">Weaverville</text></g>
+            <g class="townpin"><circle cx="478" cy="236" r="4"/><text x="430" y="226">Black Mtn</text></g>
+            <g class="townpin"><circle cx="332" cy="134" r="4"/><text x="284" y="146">Marshall</text></g>
+            <g class="townpin"><circle cx="398" cy="70" r="4"/><text x="406" y="74">Mars Hill</text></g>
+            <g class="townpin"><circle cx="232" cy="66" r="4"/><text x="186" y="56">Hot Springs</text></g>
+            <g class="townpin"><circle cx="160" cy="336" r="4"/><text x="108" y="356">Waynesville</text></g>
+            <g class="townpin"><circle cx="214" cy="270" r="4"/><text x="190" y="262">Canton</text></g>
+            <g class="townpin"><circle cx="386" cy="452" r="4"/><text x="330" y="472">Hendersonville</text></g>
+            <g class="townpin"><circle cx="372" cy="364" r="4"/><text x="380" y="378">Fletcher</text></g>
+          </g>
+        </svg>
+        <figcaption class="cmap__legend">Simplified drawing, not to scale. Route days are for scheduled work; emergency calls go out any day.</figcaption>
+      </figure>
+
+      <div class="cpanel" id="cpanel" aria-live="polite">
+        <h3>Pick a county</h3>
+        <p>Each county has its own route days, so a truck is usually already nearby. Tap one on the map to see the towns we cover there, the usual arrival time for an emergency, and what we tend to run into on those properties.</p>
+        <ul class="towns"><li>Buncombe</li><li>Henderson</li><li>Haywood</li><li>Madison</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-dark" id="counties">
+  <div class="wrap">
+
+    <article class="county-sec" id="buncombe">
+      <div>
+        <p class="eyebrow eyebrow--light">Mondays, Wednesdays and Fridays</p>
+        <h2>Septic service in <span class="hl">Buncombe County</span></h2>
+        <p class="lede">Home base. Our yard is on Old Cane Creek Road in Fairview, so Buncombe gets three route days and the shortest emergency times. A lot of the older homes around Asheville were built before sewer reached them and are still on their original concrete tanks.</p>
+        <ul class="towns" style="margin-top:16px"><li>Asheville</li><li>Fairview</li><li>Weaverville</li><li>Black Mountain</li><li>Swannanoa</li><li>Candler</li><li>Leicester</li><li>Arden</li><li>Barnardsville</li><li>Woodfin</li><li>Alexander</li></ul>
+        <ul class="badges"><li>Emergency: usually under 2 hours</li><li>Truck 1 · Ray</li></ul>
+        <div class="hero__ctas"><a class="btn btn--small" href="booking.html?county=Buncombe">Book a Buncombe day</a></div>
+      </div>
+      <div class="qa">
+        <h3>We bought an older house in West Asheville. Where's the tank?</h3>
+        <p>On houses from the 50s and 60s it's often closer to the house than people expect, sometimes under a porch addition. We find it with a probe and a locator, and if the county has the original permit drawing, we pull that first.</p>
+        <h3>Do you go up the steep driveways in Fairview and Barnardsville?</h3>
+        <p>Most of them. If the truck can't make it, we run hose: up to 300 feet without a problem. Tell us about the driveway when you book so we bring the right truck.</p>
+        <h3>Is the county permit office slow right now?</h3>
+        <p>Repair permits have been taking longer since Helene. We file them for you and keep after them, and we'll give you an honest estimate of the wait when we quote.</p>
+      </div>
+    </article>
+
+    <article class="county-sec" id="henderson">
+      <div>
+        <p class="eyebrow eyebrow--light">Tuesdays and Thursdays</p>
+        <h2>Septic service in <span class="hl">Henderson County</span></h2>
+        <p class="lede">Hendersonville, Fletcher, Mills River and Flat Rock: lots of retirees and lots of home sales, so this is where we do the most real-estate inspections. Many subdivisions here were built in the 80s and 90s with tanks that are due for a close look.</p>
+        <ul class="towns" style="margin-top:16px"><li>Hendersonville</li><li>Fletcher</li><li>Mills River</li><li>Flat Rock</li><li>Etowah</li><li>Horse Shoe</li><li>Mountain Home</li><li>Laurel Park</li><li>Zirconia</li></ul>
+        <ul class="badges"><li>Emergency: usually 2 to 3 hours</li><li>Truck 2 · Dustin</li></ul>
+        <div class="hero__ctas"><a class="btn btn--small" href="booking.html?county=Henderson">Book a Henderson day</a></div>
+      </div>
+      <div class="qa">
+        <h3>We're closing in two weeks. Can you still get the inspection done?</h3>
+        <p>Usually, yes. We hold a few inspection slots each week for exactly this. Book online and put your closing date in the notes, and we'll send the report to whoever you name.</p>
+        <h3>Our HOA says we need proof the tank was pumped.</h3>
+        <p>You get a written report with the date, gallons and photos after every pump-out. We can email a copy to the HOA directly.</p>
+        <h3>Do you serve the orchards and farms out past Edneyville?</h3>
+        <p>Yes, including farm houses with more than one tank. Tell us how many when you book so we plan the time.</p>
+      </div>
+    </article>
+
+    <article class="county-sec" id="haywood">
+      <div>
+        <p class="eyebrow eyebrow--light">Tuesdays and Fridays</p>
+        <h2>Septic service in <span class="hl">Haywood County</span></h2>
+        <p class="lede">Waynesville, Canton, Clyde and Maggie Valley. Plenty of cabins and short-term rentals, which fill a tank faster than the owner expects. Parts of Canton and Clyde flooded badly in Helene, and we're still checking systems there.</p>
+        <ul class="towns" style="margin-top:16px"><li>Waynesville</li><li>Canton</li><li>Clyde</li><li>Maggie Valley</li><li>Lake Junaluska</li><li>Bethel</li><li>Cruso</li></ul>
+        <ul class="badges"><li>Emergency: usually 2 to 3 hours</li><li>Truck 3 · Luis</li></ul>
+        <div class="hero__ctas"><a class="btn btn--small" href="booking.html?county=Haywood">Book a Haywood day</a></div>
+      </div>
+      <div class="qa">
+        <h3>I rent my cabin out. How often should it be pumped?</h3>
+        <p>More often than a full-time home of the same size, because every guest group is like a full house. Most rentals we look after are on a one- or two-year schedule. We can set up reminders and text your property manager.</p>
+        <h3>Our system was under water in the Helene flood. Is it OK?</h3>
+        <p>Have it checked. Floods push silt into the tank and can shift lids and the distribution box. We pump, look at the baffles and outlet, and tell you if the field just needs to dry out.</p>
+        <h3>Can you get to cabins up gravel roads in Maggie Valley?</h3>
+        <p>We have a smaller truck for tight switchbacks. Mention it when you book.</p>
+      </div>
+    </article>
+
+    <article class="county-sec" id="madison">
+      <div>
+        <p class="eyebrow eyebrow--light">Thursdays</p>
+        <h2>Septic service in <span class="hl">Madison County</span></h2>
+        <p class="lede">Marshall, Mars Hill, Hot Springs and Walnut. Steep lots, long driveways and rock close to the surface. Tanks out here are often far from where a truck can park, so we bring extra hose every Thursday.</p>
+        <ul class="towns" style="margin-top:16px"><li>Marshall</li><li>Mars Hill</li><li>Hot Springs</li><li>Walnut</li></ul>
+        <ul class="badges"><li>Emergency: usually 2½ to 3½ hours</li><li>Truck 1 or 2</li></ul>
+        <div class="hero__ctas"><a class="btn btn--small" href="booking.html?county=Madison">Book a Madison day</a></div>
+      </div>
+      <div class="qa">
+        <h3>Our tank is 250 feet below the house. Can you reach it?</h3>
+        <p>Yes. We carry up to 300 feet of hose. Runs over 150 feet add $60, and we'll tell you when you book.</p>
+        <h3>Do you serve the student rentals around Mars Hill?</h3>
+        <p>We do, and we'd suggest a pump-out every summer when the houses are empty. Landlords with several houses get one reminder for all of them.</p>
+        <h3>Only one day a week? What if it's urgent?</h3>
+        <p>Thursday is for scheduled work. Emergencies go out any day. Call and the on-call driver heads your way.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="sec-tight sec-cream">
+  <div class="wrap">
+    <h2 style="font-size:2rem">Just outside the line?</h2>
+    <p style="max-width:48em;color:var(--muted)">Old Fort, Burnsville, Brevard, Saluda and Tryon aren't on a regular route, but when a truck is working nearby we can often fit you in for the normal price plus a small travel charge. Call <a href="tel:+18285550142">(828) 555-0142</a> and ask. If we can't get there, we'll recommend someone local who can.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="bandTitle">
+  <svg class="edge edge--top" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true" style="fill:var(--cream)"><path d="M0 0 H1440 V18 C1300 30 1180 12 1020 22 S760 36 600 24 340 10 200 22 60 30 0 20Z"/></svg>
+  <div class="wrap band__in">
+    <div>
+      <h2 id="bandTitle">Find the next open day <span class="hl">for your road</span></h2>
+      <p>The booking calendar only shows days when a truck is already in your county, so you never pay to bring one across the mountains.</p>
+      <div class="hero__ctas">
+        <a class="btn" href="booking.html">Open the calendar</a>
+        <a class="btn btn--ghost btn--light" href="quote.html">Get a price first</a>
+      </div>
+    </div>
+    <div class="band__pins" aria-hidden="true">
+      <figure class="pin pin--a"><img src="assets/img/photos/truck-hoses.jpg" width="1024" height="683" alt="" loading="lazy"><figcaption>Packing up the hoses</figcaption></figure>
+      <figure class="pin pin--b"><img src="assets/img/photos/lids-lawn.jpg" width="1600" height="827" alt="" loading="lazy"><figcaption>Lids found</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- chrome:bottom -->
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <img src="assets/img/logo.svg" alt="" width="40" height="40">
+      <p><b>Laurel Fork Septic &amp; Pumping</b><br>Septic pumping and repair in Western North Carolina since 1998.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="services.html#pumping">Septic pumping</a>
+      <a href="services.html#inspections">Real estate inspections</a>
+      <a href="services.html#drainfields">Drainfields</a>
+      <a href="services.html#risers">Risers &amp; lids</a>
+      <a href="services.html#grease">Grease traps</a>
+      <a href="emergency.html">24/7 emergency</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="service-areas.html">Service areas</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div>
+      <h4>Book</h4>
+      <a href="booking.html">Book online</a>
+      <a href="quote.html">Request a quote</a>
+      <a href="tel:+18285550142">(828) 555-0142</a>
+      <a href="mailto:office@laurelforkseptic.com">office@laurelforkseptic.com</a>
+      <p class="foot__small">1180 Old Cane Creek Rd<br>Fairview, NC 28730</p>
+    </div>
+  </div>
+  <div class="wrap foot__base">
+    <p>© <span id="yr">2026</span> Laurel Fork Septic &amp; Pumping, LLC · NC On-Site Wastewater cert. #4127-I · Licensed &amp; insured</p>
+    <a href="dashboard/login.html">Owner login</a>
+  </div>
+  <details class="wrap credits">
+    <summary>Photo and video credits</summary>
+    <p>
+      Pump truck photos: <a href="https://www.flickr.com/photos/80223459@N05/52164686492">1</a>, <a href="https://www.flickr.com/photos/80223459@N05/48266809926">2</a>, <a href="https://www.flickr.com/photos/80223459@N05/48266814481">3</a> by Yellowstone National Park (public domain).
+      Installation photos: <a href="https://www.flickr.com/photos/40333667@N06/6173838412">risers</a> and <a href="https://www.flickr.com/photos/40333667@N06/6173314971">drainfield</a> by GlissMedia.
+      <a href="https://www.flickr.com/photos/60436643@N00/3448771431">Grease trap</a> by peretzpup.
+      <a href="https://www.flickr.com/photos/146832554@N06/44914081791">Asheville</a> by pom'.
+      These are licensed <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.
+      <a href="https://commons.wikimedia.org/w/index.php?curid=170104778">Tank in red clay</a> by Jonathan Billinger (CC BY-SA 2.0);
+      <a href="https://commons.wikimedia.org/w/index.php?curid=90724340">tank with risers</a> and <a href="https://commons.wikimedia.org/wiki/File:Japanese_septic_tank.jpg">fiberglass tank</a> by Project Kei, and
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_tank_1.jpg">concrete tank</a> by Nonztp, cropped (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>);
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_Tank_(3190648345).jpg">tank in gravel</a> by SuSanA Secretariat and
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_Systems_and_Steep_Slopes_(33)_(5097752780).jpg">tank outlet</a>,
+      <a href="https://commons.wikimedia.org/wiki/File:Off-Site_Septic_Systems_(24)_(5097134293).jpg">pipes in red clay</a>,
+      <a href="https://commons.wikimedia.org/wiki/File:Off-Site_Septic_Systems_(36)_(5097137815).jpg">drainfield in the woods</a> and
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_Systems_and_Steep_Slopes_(17)_(5097149273).jpg">line on a slope</a> by Soil Science from Raleigh, some cropped (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>);
+      <a href="https://commons.wikimedia.org/wiki/File:Septic_tank_image_01.jpg">tank lids</a> by Wikideas1 (CC0).
+      Hero video: made from the pump truck, fiberglass tank and gravel-bed tank photos credited above (CC BY-SA 4.0).
+      Videos are embedded from YouTube and belong to their channels: Southwest Environmental Finance Center, NH Department of Environmental Services, Mississippi State University Extension, OkstateWater.
+    </p>
+  </details>
+</footer>
+
+<div class="mbar">
+  <a href="tel:+18285550142">Call</a>
+  <a href="quote.html">Get a quote</a>
+</div>
+
+<div class="chat" id="chat">
+  <button class="chat__launch" id="chatLaunch" aria-expanded="false" aria-controls="chatPanel">
+    <span class="chat__avatar">D</span>
+    <span class="chat__label">Questions? <b>Chat with us</b></span>
+  </button>
+  <section class="chat__panel" id="chatPanel" aria-label="Chat with Darlene" hidden>
+    <header class="chat__head">
+      <span class="chat__avatar">D</span>
+      <div><b>Darlene</b><small>Laurel Fork Septic · office chat</small></div>
+      <button class="chat__close" id="chatClose" aria-label="Close chat">×</button>
+    </header>
+    <div class="chat__log" id="chatLog" aria-live="polite"></div>
+    <div class="chat__chips" id="chatChips"></div>
+    <form class="chat__form" id="chatForm">
+      <input id="chatInput" placeholder="Type your question…" autocomplete="off" aria-label="Your message">
+      <button aria-label="Send">➤</button>
+    </form>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<!-- /chrome:bottom -->
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/leads.js"></script>
+<script src="assets/js/tools.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/chatbot.js"></script>
+</body>
+</html>
